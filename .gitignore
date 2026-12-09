@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated artifacts
+models/
+results/*.png
+results/*.csv
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
